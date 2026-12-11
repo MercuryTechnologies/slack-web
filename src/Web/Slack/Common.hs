@@ -92,7 +92,7 @@ $(deriveJSON (jsonOpts "message") ''Message)
 
 -- | Contains errors that can be returned by the slack API.
 -- constrast with 'SlackClientError' which additionally
--- contains errors which occured during the network communication.
+-- contains errors which occurred during the network communication.
 --
 -- Includes an Object correponding to the @response_metadata@ field.
 --
